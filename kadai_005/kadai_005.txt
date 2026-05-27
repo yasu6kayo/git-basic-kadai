@@ -1,0 +1,32 @@
+
+> cd /Users/kayo/Desktop/samurai
+
+> mkdir git_challenge
+
+> cd git_challenge
+
+> git init
+
+> touch hello_world.txt
+
+> git add hello_world.txt
+
+> git commit -m"hello_world.txtを追加"
+[main (root-commit) 8e1dd16] hello_world.txtを追加
+ 1 file changed, 1 insertion(+)
+ create mode 100644 hello_world.txt
+
+> git add hello_world.txt
+
+> git commit -m"日本語訳を追記"
+[main 254576c] 日本語訳を追記
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+> git status
+On branch main
+nothing to commit, working tree clean
+
+> git log --oneline
+254576c (HEAD -> main) 日本語訳を追記
+8e1dd16 hello_world.txtを追加
+

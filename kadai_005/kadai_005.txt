@@ -7,7 +7,7 @@
 
 > git init
 
-> touch hello_world.txt
+> echo "Hello World! " >> hello_world.txt
 
 > git add hello_world.txt
 
@@ -15,6 +15,8 @@
 [main (root-commit) 8e1dd16] hello_world.txtを追加
  1 file changed, 1 insertion(+)
  create mode 100644 hello_world.txt
+
+> echo "こんにちは、世界！ " >> hello_world.txt
 
 > git add hello_world.txt
 
